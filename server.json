@@ -3,7 +3,7 @@
   "name": "dev.routebase/routebase",
   "title": "Routebase",
   "description": "Design, mock, test, document and monitor your APIs from one living OpenAPI spec.",
-  "version": "2.0.1",
+  "version": "2.1.0",
   "websiteUrl": "https://routebase.dev/mcp-server/",
   "icons": [
     {
@@ -42,8 +42,35 @@
     {
       "registryType": "npm",
       "identifier": "routebase-mcp",
-      "version": "2.0.1",
+      "version": "2.1.0",
       "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ROUTEBASE_API_KEY",
+          "description": "Routebase API key (Settings -> API Keys)",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "ROUTEBASE_REGION",
+          "description": "Home region of the account: eu (default) or us",
+          "isRequired": false,
+          "default": "eu",
+          "choices": [
+            "eu",
+            "us"
+          ]
+        }
+      ]
+    },
+    {
+      "registryType": "nuget",
+      "identifier": "Routebase.McpServer",
+      "version": "2.1.0",
+      "runtimeHint": "dnx",
       "transport": {
         "type": "stdio"
       },
