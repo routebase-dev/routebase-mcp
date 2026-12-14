@@ -11,7 +11,7 @@ The plugin adds the hosted Routebase MCP server and four skills that guide Claud
 
 ## Connection and data
 
-The plugin connects to one remote server at `https://mcp.routebase.dev`, which is operated by Routebase GmbH. Claude asks the user to sign in with a Routebase account through OAuth the first time a tool is used, so the plugin stores no API key and requests no credentials of its own. Requests carry only the tool arguments that Claude sends, and the server acts with the permissions of the signed-in user. The plugin itself contains no executable code, hooks or local servers.
+The plugin connects to one remote server at `https://mcp.routebase.dev/?profile=directory`, which is operated by Routebase GmbH. The profile parameter limits the tools that Claude loads to the workflows of these skills, which cover design, versioning, documentation, mocks and contract tests. Without the parameter, the same address offers the full feature set of Routebase. Claude asks the user to sign in with a Routebase account through OAuth the first time a tool is used, so the plugin stores no API key and requests no credentials of its own. Requests carry only the tool arguments that Claude sends, and the server acts with the permissions of the signed-in user. The plugin itself contains no executable code, hooks or local servers.
 
 Workspaces in the EU and in the US region use the same address, because the server routes every signed-in account to the region in which its workspace is hosted.
 

@@ -1,6 +1,6 @@
 {
-  "routebase-mcp-linux-x64": "0de9d20b77ad20ac6c4fd7298a6cc716c50ace77c6941b93b09dd7450b68cc00",
-  "routebase-mcp-osx-arm64": "39d893e90fa4cba5dfe3c5164883d7f99ff5083e27742141a7e643e6a67908e8",
-  "routebase-mcp-osx-x64": "8bdeaa19b50552b0f495c3fb9accecb665c96a4f8e457a16e1c20891a3da0c49",
-  "routebase-mcp-win-x64.exe": "7d89a39fd54006e6a31a4d138b6ca5e56921c7a7db2daa18be7c371c9c542470"
+  "routebase-mcp-linux-x64": "84ed455cfaab2a402e90a1ee0d7269e5647a02e08c9161c469d84dc9eca8b535",
+  "routebase-mcp-osx-arm64": "f9bc9979879934be84abc1f4945e83dabb5ba038b6770e95bab70226751ba02c",
+  "routebase-mcp-osx-x64": "f91d69fb3b893c2bb5e68a1aa20c8a99530b50a18eafeea62f30dd7f7ce75aec",
+  "routebase-mcp-win-x64.exe": "d57e635b0c3ec40647f9d0e5deac9dec1db580aecf3fabffaed63ad7f4f831c2"
 }

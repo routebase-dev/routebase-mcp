@@ -3,7 +3,7 @@
   "name": "dev.routebase/routebase",
   "title": "Routebase",
   "description": "Design, mock, test, document and monitor your APIs from one living OpenAPI spec.",
-  "version": "2.1.0",
+  "version": "2.1.2",
   "websiteUrl": "https://routebase.dev/mcp-server/",
   "icons": [
     {
@@ -42,7 +42,7 @@
     {
       "registryType": "npm",
       "identifier": "routebase-mcp",
-      "version": "2.1.0",
+      "version": "2.1.2",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
@@ -69,7 +69,7 @@
     {
       "registryType": "nuget",
       "identifier": "Routebase.McpServer",
-      "version": "2.1.0",
+      "version": "2.1.2",
       "runtimeHint": "dnx",
       "transport": {
         "type": "stdio"
