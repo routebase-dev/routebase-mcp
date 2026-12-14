@@ -1,0 +1,26 @@
+{
+  "name": "routebase",
+  "displayName": "Routebase",
+  "version": "2.1.1",
+  "description": "Routebase keeps API documentation, mock servers and contract tests in sync with one living OpenAPI spec, and this plugin lets Claude design, check and publish that spec under the same permissions as the team.",
+  "author": {
+    "name": "Routebase GmbH",
+    "url": "https://routebase.dev"
+  },
+  "homepage": "https://routebase.dev/mcp-server/",
+  "repository": "https://github.com/routebase-dev/routebase-mcp",
+  "license": "MIT",
+  "keywords": [
+    "api",
+    "openapi",
+    "api-design",
+    "contract-testing",
+    "mock-server",
+    "api-documentation"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://docs.routebase.dev/mcp-quickstart/",
+  "supportUrl": "https://routebase.dev/support/",
+  "privacyPolicyUrl": "https://routebase.dev/privacy/",
+  "termsOfServiceUrl": "https://routebase.dev/terms/"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "routebase": {
+      "type": "http",
+      "url": "https://mcp.routebase.dev"
+    }
+  }
+}
